@@ -1,0 +1,2 @@
+# AI-SMART-CHECKER-APP
+.
